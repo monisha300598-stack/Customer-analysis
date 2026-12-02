@@ -37,6 +37,7 @@ The dataset contains 1,000 transactions covering the period from January 2021 to
 | Mall Performance | Forum Istanbul recorded the lowest revenue, approximately TL 104,224.05. |
 | Sales Volume | A total of 2,981 units were sold across the transactions. |
 
+
 ## Recommendations
 
 | Business Area | Recommendations |
@@ -47,4 +48,15 @@ The dataset contains 1,000 transactions covering the period from January 2021 to
 | Mall Performance | Study the successful sales patterns of Mall of Istanbul and identify improvement opportunities for lower-performing malls. |
 | Inventory Management | Use transaction and quantity trends to improve inventory planning and reduce stock-related issues. |
 | Sales Strategy | Monitor monthly sales trends to identify seasonal demand and plan promotional activities accordingly. |
+
+
+
+
+
+
+
+
+
+
+
 This project demonstrates how customer and transaction data can be used to understand retail performance, identify purchasing patterns, and support data-driven business decisions.
